@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "scheme": "pixelcritic",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "name": "PixelCritic",
+    "slug": "pixelcritic",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/logoPixelCritic.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#100E17",
+        "foregroundImage": "./src/assets/logoPixelCritic.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.anonymous.pixelcritic"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-image-picker",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./src/assets/logoPixelCritic.png",
+          "imageWidth": 300,
+          "resizeMode": "contain",
+          "backgroundColor": "#100E17",
+          "dark": {
+            "backgroundColor": "#100E17"
+          }
+        }
+      ]
+    ]
+  }
+}
